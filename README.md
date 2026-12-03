@@ -1,91 +1,84 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9891c4&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9891c4&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+Randy+Tellez+Galan;I'm+a+Senior+Frontend+Developer;Specialist+in+Vue+%26+Nuxt;Passionate+about+UI,UX+%26+Performance)](https://git.io/typing-svg)
-
-[![Randy Tellez's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kronhyx&bg_color=0d1117&color=9891c4&line=9891c4&point=9891c4&area=true&area_color=9891c4&hide_border=true)](https://github.com/kronhyx/)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:ba2746&height=170&section=header&text=Randy%20Tellez%20Gal%C3%A1n&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Senior%20Frontend%20Engineer%20%C2%B7%20Founder%20of%20Merkaly&descAlignY=58&descSize=16" alt="Randy Tellez Galán" />
 
 <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=kronhyx&theme=matrix&bg_color=0d1117&row=2&no-bg=true&column=3&color=fff&margin-w=15&margin-h=15" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=900&color=BA2746&center=true&vCenter=true&width=640&lines=I+design+and+ship+SaaS+products+end+to+end;Frontend+architecture+%C2%B7+Design+systems+%C2%B7+Performance;Vue+%2F+Nuxt+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+RabbitMQ" alt="Typing intro" /></a>
 </p>
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        <img src="https://camo.githubusercontent.com/d552948e7884c41fde2d32b9221d79f0df2076c7d824aaab954ca93f53d95884/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="30px"> Welcome to my profile!
-      </h1>
-    </summary>
-  </ul>
-</div>
-
-## 👤 &nbsp;About Me
-
-I’m Randy, a Cuban software engineer living in Brazil.  
-I’ve been building digital products since my teenage years, from web apps to SaaS platforms. Today, I focus on **frontend architecture, UI/UX design, and performance optimization**, especially with **Vue, Nuxt, and TypeScript**.  
-
-I enjoy solving complex problems with clean, scalable solutions, and I’m passionate about sharing knowledge and working with international teams.
-
-### Quick Facts
-
-- 🌍 Based in Florianópolis, Brazil — originally from Havana, Cuba  
-- 💻 Senior Frontend Developer, currently working at **SmartBarrel**  
-- 🚀 Building my own SaaS product: **TaLegacy CRM**  
-- ⚡ Skilled in Vue, Nuxt, Node.js, MongoDB, Docker & modern web stacks  
-- 🏗 Experience leading projects from idea → PoC → MVP → Production  
-- 👨‍👩‍👧‍👦 Family man — proud husband and father of twins  
-
-### Connect with me
-
-<a href = "mailto:kronhyx@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Gmail-9891c4?style=for-the-badge&logo=gmail&logoColor=fff" target="_blank"></a>
-<a href = "https://www.instagram.com/merkaly.io/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Instagram-9891c4?style=for-the-badge&logo=instagram&logoColor=fff" target="_blank"></a>
-<a href="https://www.linkedin.com/in/kronhyx/" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-9891c4?style=for-the-badge&logo=linkedin&logoColor=fff" target="_blank"></a>
-<a href="https://medium.com/@kronhyx" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Medium-9891c4?style=for-the-badge&logo=medium&logoColor=fff" target="_blank"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kronhyx"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=BA2746" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@kronhyx"><img src="https://img.shields.io/badge/Medium-0d1117?style=flat-square&logo=medium&logoColor=BA2746" alt="Medium" /></a>
+  <a href="https://x.com/kronhyx"><img src="https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=BA2746" alt="X" /></a>
+  <a href="mailto:kronhyx@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=BA2746" alt="Email" /></a>
+  <a href="https://merkaly.io"><img src="https://img.shields.io/badge/merkaly.io-0d1117?style=flat-square&logo=shopify&logoColor=BA2746" alt="Merkaly" /></a>
+</p>
 
 ---
+
+### About
+
+10+ years building for the web. I focus on **frontend architecture, product engineering and performance**, and I own the whole loop: product, system design, code and delivery.
+
+- 🛒 Founder & engineer at **[Merkaly](https://merkaly.io)**, a multi-tenant dropshipping SaaS for Brazilian merchants
+- 💼 Senior Frontend Engineer at **Solvable** (Nuxt 4 + Sanity)
+- 🏗 Led products from **idea → PoC → MVP → production** for international teams
+
+### Featured work: Merkaly
+
+A multi-tenant SaaS I designed and run end to end.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🖥 Frontends</b><br/>
+      <sub>Merchant admin, per-store storefronts and an internal dashboard built with Nuxt.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>⚙️ Services</b><br/>
+      <sub>Event-driven backend with NestJS, MongoDB and RabbitMQ, plus identity and payments integrations.</sub>
+    </td>
+  </tr>
+</table>
+
+### Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Frontend</b><br/>
+      <sub>Architecture, design systems and performance for large Vue and React apps.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,ts,tailwind&theme=dark" alt="Vue, Nuxt, React, Next.js, TypeScript, Tailwind" />
+    </td>
+    <td width="50%" valign="top">
+      <b>Backend</b><br/>
+      <sub>APIs and services with Node/NestJS and PHP/Symfony.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,symfony,php&theme=dark" alt="Node.js, NestJS, Symfony, PHP" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Data & messaging</b><br/>
+      <sub>Document and relational data, queues and event-driven systems.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,rabbitmq,redis&theme=dark" alt="MongoDB, PostgreSQL, MySQL, RabbitMQ, Redis" />
+    </td>
+    <td valign="top">
+      <b>Delivery</b><br/>
+      <sub>Containers, CI/CD and cloud deployments, from Figma to production.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,figma&theme=dark" alt="Docker, GitHub Actions, AWS, Vercel, Figma" />
+    </td>
+  </tr>
+</table>
+
+### Activity
+
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/Kronhyx/Kronhyx/output/stats.svg" alt="GitHub activity" />
+  <img height="165" src="https://streak-stats.demolab.com?user=kronhyx&hide_border=true&background=0d1117&ring=BA2746&fire=BA2746&currStreakLabel=BA2746&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak" />
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kronhyx/kronhyx/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kronhyx/kronhyx/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/kronhyx/kronhyx/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kronhyx/Kronhyx/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kronhyx/Kronhyx/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kronhyx/Kronhyx/output/snake.svg" />
 </picture>
 
----
-
-## ⭐️ &nbsp;GitHub Stats
-
-<a href="https://github.com/kronhyx">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kronhyx&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kronhyx&layout=compact&langs_count=6&theme=merko"/>
-</a>
-
----
-
-## 🛠 &nbsp;Languages & Techs
-
-### Tools
-
-[![Development Tools](https://skillicons.dev/icons?i=docker,postman,git,github,figma,vercel,cypress,apple,windows,vscode,idea,npm,pnpm,bash)](https://github.com/kronhyx)
-
-### Back-end
-
-[![Back-end Development Skills](https://skillicons.dev/icons?i=nodejs,express,java,spring,maven,php,python,django,typescript,prisma,c,cpp,cs)](https://github.com/kronhyx)
-
-### Front-end
-
-[![Front-end Development Skills](https://skillicons.dev/icons?i=vue,nuxt,html,css,js,react,next,vite,tailwind,jquery,bootstrap,sass,styledcomponents)](https://github.com/kronhyx)
-
-### Database
-
-[![Database Skills](https://skillicons.dev/icons?i=mysql,postgresql,sqlite,mongodb,firebase)](https://github.com/kronhyx)
-
-### Mobile
-
-[![Mobile Development Skills](https://skillicons.dev/icons?i=swift,kotlin)](https://github.com/kronhyx)
-
-<br>
-
-<div align="center">
-    <img src="https://komarev.com/ghpvc/?username=kronhyx&color=9891c4" alt="Profile views" />
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9891c4&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ba2746,100:0d1117&height=100&section=footer" alt="" />
