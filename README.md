@@ -22,52 +22,51 @@
 - 💼 Senior Frontend Engineer at **Solvable** (Nuxt 4 + Sanity)
 - 🏗 Led products from **idea → PoC → MVP → production** for international teams
 
-### Featured work: the Merkaly platform
+### Featured work: Merkaly
 
-An event-driven SaaS I designed and run end to end.
+A multi-tenant SaaS I designed and run end to end.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <b>🖥 Frontends</b><br/>
-      <sub>Nuxt 4 merchant admin, per-store storefronts, internal dashboard and a NativeScript-Vue mobile PoC.</sub>
+      <sub>Merchant admin, per-store storefronts and an internal dashboard built with Nuxt.</sub>
     </td>
     <td width="50%" valign="top">
       <b>⚙️ Services</b><br/>
-      <sub>NestJS + MongoDB API, payments, providers, webhooks and notifications talking over RabbitMQ. Auth0 as code.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/merkaly-io/nuxt"><b>@merkaly/nuxt</b></a>
-      <a href="https://www.npmjs.com/package/@merkaly/nuxt"><img src="https://img.shields.io/npm/v/@merkaly/nuxt?style=flat-square&color=ba2746&label=" align="right" alt="npm" /></a><br/>
-      <sub>Shared Nuxt 4 module: UI primitives, composables and auth runtime.</sub>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/merkaly-io/nest"><b>@merkaly/nest</b></a>
-      <a href="https://www.npmjs.com/package/@merkaly/nest"><img src="https://img.shields.io/npm/v/@merkaly/nest?style=flat-square&color=ba2746&label=" align="right" alt="npm" /></a><br/>
-      <sub>NestJS foundation: logger, RabbitMQ events and email contracts.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/merkaly-io/api"><b>@merkaly/api</b></a>
-      <a href="https://www.npmjs.com/package/@merkaly/api"><img src="https://img.shields.io/npm/v/@merkaly/api?style=flat-square&color=ba2746&label=" align="right" alt="npm" /></a><br/>
-      <sub>Typed API contracts (entities, validators, enums) shared by every frontend.</sub>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/merkaly-io/actions"><b>merkaly-io/actions</b></a><br/>
-      <sub>Reusable GitHub Actions for setup, deploy, publish and release.</sub>
+      <sub>Event-driven backend with NestJS, MongoDB and RabbitMQ, plus identity and payments integrations.</sub>
     </td>
   </tr>
 </table>
 
-### Stack
+### Expertise
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,vue,nuxt,nodejs,nestjs,mongodb,rabbitmq,docker,githubactions,tailwind,figma&theme=dark" alt="Main stack" />
-</p>
-<sub>Also comfortable with React/Next, PHP/Symfony, PostgreSQL and AWS.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Frontend</b><br/>
+      <sub>Architecture, design systems and performance for large Vue and React apps.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,ts,tailwind&theme=dark" alt="Vue, Nuxt, React, Next.js, TypeScript, Tailwind" />
+    </td>
+    <td width="50%" valign="top">
+      <b>Backend</b><br/>
+      <sub>APIs and services with Node/NestJS and PHP/Symfony.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,symfony,php&theme=dark" alt="Node.js, NestJS, Symfony, PHP" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Data & messaging</b><br/>
+      <sub>Document and relational data, queues and event-driven systems.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,rabbitmq,redis&theme=dark" alt="MongoDB, PostgreSQL, MySQL, RabbitMQ, Redis" />
+    </td>
+    <td valign="top">
+      <b>Delivery</b><br/>
+      <sub>Containers, CI/CD and cloud deployments, from Figma to production.</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,figma&theme=dark" alt="Docker, GitHub Actions, AWS, Vercel, Figma" />
+    </td>
+  </tr>
+</table>
 
 ### Activity
 
