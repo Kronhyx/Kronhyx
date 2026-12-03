@@ -16,14 +16,11 @@
 
 ### About
 
-I'm a Cuban software engineer living in Florianópolis, Brazil. I've been building for the web for over a decade, and today I focus on **frontend architecture, product engineering and performance**.
-
-I like owning the whole loop: shaping the product, designing the system, writing the code and shipping it to real users.
+10+ years building for the web. I focus on **frontend architecture, product engineering and performance**, and I own the whole loop: product, system design, code and delivery.
 
 - 🛒 Founder & engineer at **[Merkaly](https://merkaly.io)**, a multi-tenant dropshipping SaaS for Brazilian merchants
 - 💼 Senior Frontend Engineer at **Solvable** (Nuxt 4 + Sanity)
 - 🏗 Led products from **idea → PoC → MVP → production** for international teams
-- 👨‍👩‍👧‍👦 Husband and proud dad of twins
 
 ### Featured work: the Merkaly platform
 
