@@ -71,7 +71,7 @@ A multi-tenant SaaS I designed and run end to end.
 ### Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.hackclub.dev/api?username=kronhyx&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=BA2746&icon_color=BA2746&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Kronhyx/Kronhyx/output/stats.svg" alt="GitHub activity" />
   <img height="165" src="https://streak-stats.demolab.com?user=kronhyx&hide_border=true&background=0d1117&ring=BA2746&fire=BA2746&currStreakLabel=BA2746&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak" />
 </p>
 
