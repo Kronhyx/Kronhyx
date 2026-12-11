@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-label="GitHub activity">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #ba2746; }
+    .label { font: 400 14px 'Segoe UI', Ubuntu, sans-serif; fill: #c9d1d9; }
+    .value { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #ffffff; }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+  </style>
+  <rect x="0.5" y="0.5" width="466" height="194" rx="6" fill="#0d1117"/>
+  <text x="25" y="36" class="title">GitHub activity</text>
+  <g style="animation: fade .5s ease 0.1s both">
+    <circle cx="28" cy="66" r="3" fill="#ba2746"/>
+    <text x="42" y="70" class="label">Contributions (last 12 months)</text>
+    <text x="440" y="70" class="value" text-anchor="end">4,942</text>
+  </g>
+  <g style="animation: fade .5s ease 0.18s both">
+    <circle cx="28" cy="88" r="3" fill="#ba2746"/>
+    <text x="42" y="92" class="label">Commits + private work</text>
+    <text x="440" y="92" class="value" text-anchor="end">4,693</text>
+  </g>
+  <g style="animation: fade .5s ease 0.26s both">
+    <circle cx="28" cy="110" r="3" fill="#ba2746"/>
+    <text x="42" y="114" class="label">Pull requests</text>
+    <text x="440" y="114" class="value" text-anchor="end">16</text>
+  </g>
+  <g style="animation: fade .5s ease 0.33999999999999997s both">
+    <circle cx="28" cy="132" r="3" fill="#ba2746"/>
+    <text x="42" y="136" class="label">Code reviews</text>
+    <text x="440" y="136" class="value" text-anchor="end">232</text>
+  </g>
+  <g style="animation: fade .5s ease 0.42000000000000004s both">
+    <circle cx="28" cy="154" r="3" fill="#ba2746"/>
+    <text x="42" y="158" class="label">Repositories contributed to</text>
+    <text x="440" y="158" class="value" text-anchor="end">7</text>
+  </g>
+  <g style="animation: fade .5s ease 0.5s both">
+    <circle cx="28" cy="176" r="3" fill="#ba2746"/>
+    <text x="42" y="180" class="label">Years on GitHub</text>
+    <text x="440" y="180" class="value" text-anchor="end">10</text>
+  </g>
+</svg>
